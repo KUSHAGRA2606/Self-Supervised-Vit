@@ -1,0 +1,13 @@
+Dataset,Model,mIoU,Target IoU,Other IoU,Inst F1@0.5
+Real Hand-Labelled,W4 +ms 448 (pseudo),0.6471,0.5625,0.4195,0.3222
+Real Hand-Labelled,W4 Linear 448 (pseudo),0.6164,0.5163,0.3804,0.2869
+Real Hand-Labelled,photutils (baseline),0.5916,0.4806,0.3469,0.1877
+Real Hand-Labelled,W4 Linear (pseudo),0.5673,0.4762,0.297,0.2043
+Real Hand-Labelled,W5 Linear (sim-only),0.4372,0.0097,0.3312,0.3327
+Real Hand-Labelled,W3 Naive Attention,0.3405,0.1269,0.0,0.083
+Sim Test (BTK),photutils (baseline),0.6433,0.4932,0.4449,0.3486
+Sim Test (BTK),W5 Linear (sim-only),0.5783,0.2811,0.4593,0.4328
+Sim Test (BTK),W4 +ms 448 (pseudo),0.4912,0.2796,0.2018,0.3043
+Sim Test (BTK),W4 Linear (pseudo),0.4778,0.2327,0.2132,0.1667
+Sim Test (BTK),W4 Linear 448 (pseudo),0.4634,0.2392,0.1626,0.1721
+Sim Test (BTK),W3 Naive Attention,0.3046,0.0284,0.0,0.008
