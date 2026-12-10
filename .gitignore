@@ -2,6 +2,9 @@
 # macOS
 .DS_Store
 
+# Local Python environments
+.venv-label-studio/
+
 # Week 4 heavy data, masks & checkpoints
 Week-4/data/cutouts/
 Week-4/results/pseudo_labels/*.npy
